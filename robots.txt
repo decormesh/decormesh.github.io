@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://decormesh.github.io/sitemap.xml
